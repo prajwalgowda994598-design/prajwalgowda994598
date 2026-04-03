@@ -12,12 +12,8 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=prajwalgowda994598&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalgowda994598&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=prajwalgowda994598&theme=default&no-frame=false&no-bg=false&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
+ !!
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=prajwalgowda994598&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
